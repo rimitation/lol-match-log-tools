@@ -1,0 +1,19 @@
+# Secrets and personal data — never commit these
+riot_api_key.txt
+puuid_cache.json
+riot-data/
+*.riot.json
+rank_snapshot.json
+baseline_aggregates.json
+
+# Replay files and capture outputs (contain other players' data)
+*.rofl
+*.capture.json
+*.raw.json
+*.summary.json
+*.summary.md
+
+__pycache__/
+dist/
+build/
+*.spec
